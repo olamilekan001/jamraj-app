@@ -1,4 +1,9 @@
 import React from "react";
+import img from "../assets/images/CEO.jpeg";
+import img1 from "../assets/images/house1.jpeg";
+import img2 from "../assets/images/house5.jpeg";
+import img3 from "../assets/images/PROJ.jpeg";
+import img4 from "../assets/images/CEO1.jpeg";
 
 const AboutceoSection = () => {
   return (
@@ -15,7 +20,7 @@ const AboutceoSection = () => {
             </p>
           </div>
           <div className="portrait">
-            <img src="" alt="" width={800} height={1000} />
+            <img src={img} alt="" width={800} height={1000} />
           </div>
         </div>
       </div>
@@ -87,7 +92,10 @@ const AboutceoSection = () => {
 
       <div aria-labelledby="bio-h" className="section">
         <div class="wrap cols">
-          <h2 id="bio-h">Biography</h2>
+          <div>
+            <h2 id="bio-h">Biography</h2>
+            <img src={img4} alt="" width={500} height={800} />
+          </div>
           <div class="prose">
             <p>
               Meet Our CEO JAMIU OLAITAN OWODUNNI – Founder & Chief Executive
@@ -194,37 +202,33 @@ const AboutceoSection = () => {
 
       <div aria-labelledby="proj-h" className="section">
         <div class="wrap">
-          <h2 id="proj-h">Projects led by [CEO First Name]</h2>
+          <h2 id="proj-h">Projects led by OWODUNNI</h2>
           <div class="projects">
             <article class="project">
               <div class="img">
-                <img
-                  src="images/project-1.jpg"
-                  alt="[Project 1 name]"
-                  loading="lazy"
-                />
+                <img src={img1} alt="[Project 1 name]" loading="lazy" />
               </div>
               <div class="info">
-                <h3>[Project 1 name]</h3>
-                <p>[Location, year, and one line on scope or value.]</p>
+                <h3>ATERE HOUSE</h3>
+                <p>Offa</p>
               </div>
             </article>
             <article class="project">
               <div class="img">
-                <img src="" alt="" loading="lazy" />
+                <img src={img2} alt="" loading="lazy" />
               </div>
               <div class="info">
-                <h3>[Project 2 name]</h3>
-                <p>[Location, year, and one line on scope or value.]</p>
+                <h3>ALHAJI AROWOLO HOUSE</h3>
+                <p>Lagos</p>
               </div>
             </article>
             <article class="project">
               <div class="img">
-                <img src="" alt="" loading="lazy" />
+                <img src={img3} alt="" loading="lazy" />
               </div>
               <div class="info">
-                <h3>[Project 3 name]</h3>
-                <p>[Location, year, and one line on scope or value.]</p>
+                <h3>OWODUNNI FAMILY HOUSE</h3>
+                <p>Ilorin</p>
               </div>
             </article>
           </div>
@@ -235,22 +239,25 @@ const AboutceoSection = () => {
         <div class="wrap">
           <h2 id="contact-h">Contact the CEO's office</h2>
           <address>
-            <span>[Company Name], [Street Address], [City, State]</span>
             <span>
-              Phone: <a href="tel:+234XXXXXXXXXX">+234 XXX XXX XXXX</a>
+              JAMRAJ BUILDERS, NO 20, DURO ADEWALE STREET, ABARANJE, IKOTUN
+              LAGOS, Lagos State
             </span>
             <span>
-              Email:{" "}
-              <a href="mailto:ceo@yourcompany.com">ceo@yourcompany.com</a>
+              Phone: <a href="#">+2348061468865</a>
+            </span>
+            <span>
+              Email:{""}
+              <a href="#">jamrajconstruction@gmail.com</a>
             </span>
           </address>
           <a class="btn" href="/contact">
             Send a message
           </a>
-          <div class="social">
+          {/* <div class="social">
             <a href="https://linkedin.com/in/your-ceo">LinkedIn</a>
             <a href="https://x.com/your-ceo">X</a>
-          </div>
+          </div> */}
         </div>
       </div>
     </>
