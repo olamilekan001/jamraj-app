@@ -251,7 +251,7 @@ const AboutceoSection = () => {
               <a href="#">jamrajconstruction@gmail.com</a>
             </span>
           </address>
-          <a class="btn" href="/contact">
+          <a class="btn" href="https://wa.me/2348061468865" target="_blank">
             Send a message
           </a>
           {/* <div class="social">
