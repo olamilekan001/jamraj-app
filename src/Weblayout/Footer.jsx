@@ -143,7 +143,10 @@ const Footer = () => {
         <div className="footer-shape relative bg-[rgb(239,14,14)]">
           <p className="footer-name text-white">
             Designed by
-            <a href="" className="text-black">
+            <a
+              href="https://isholalateef-gnrx.vercel.app/"
+              className="text-black"
+            >
               {" "}
               CODE & CANVA
             </a>
